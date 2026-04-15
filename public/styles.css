@@ -1,0 +1,42 @@
+
+
+
+body {
+    background-color: #0b0c10 ;
+    color: #ffffff;
+}
+
+
+.card {
+    background-color: #1f2833;
+    color: white;
+    border: 1px solid #45a29e ;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0, 255, 204, 0.2) ;
+}
+
+.btn-dark {
+    background-color: #45a29e ;
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #66fcf1 ;
+    color: #0b0c10;
+}
+
+.card-hover:hover .game-img { transform: scale(1.1); }
+.category-badge {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(0, 255, 255, 0.7); color: black;
+  padding: 2px 8px; border-radius: 5px; font-size: 0.7rem; font-weight: bold;
+}
+
+.min-vh-100 {
+    background-color: #0b0c10;
+    color: white;
+}
